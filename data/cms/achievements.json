@@ -512,28 +512,6 @@
     "order": 24
   },
   {
-    "id": "ach-1796135770123",
-    "groups": [
-      "unepal",
-      "leadership",
-      "public-speaking"
-    ],
-    "title": "Event Organiser & Host – 1st UNepal Polymath Championship: General Knowledge Olympiad – 2026",
-    "category": "Academic Event · Competition · Leadership",
-    "date": "2026-11-25",
-    "result": "",
-    "organizer": "Leadership & Dialogue Forum, UNepal",
-    "location": "SAST Seminar Hall, University of Nepal, Lazimpat, Kathmandu, Nepal",
-    "summary": "Organised and hosted the 1st UNepal Polymath Championship: General Knowledge Olympiad – 2026, a university-level general knowledge competition organised by the Leadership & Dialogue Forum, University of Nepal. I got the privilege to lead the event's planning, coordination, and execution, and served as the event host and quizmaster.",
-    "description": "The **1st UNepal Polymath Championship: General Knowledge Olympiad – 2026** was organised by the Leadership & Dialogue Forum, University of Nepal, on 25 November 2026 at the SAST Seminar Hall.\n\nAs the President of the Leadership & Dialogue Forum, I took the initiative to organise and coordinate this inaugural university-level academic competition, serving as its Event Organiser and Quizmaster.\n\nThe competition was designed to foster intellectual curiosity, general knowledge, critical thinking, teamwork, and healthy competition among undergraduate students of the University of Nepal.\n\nThe championship featured a written multiple-choice screening round, through which six teams qualified for the Grand Finale. The event brought together students, university leadership, faculty members, and distinguished guests to celebrate knowledge, intellectual engagement, and academic excellence.\n\nMy responsibilities included:\n\n- Conceptualising and coordinating the championship.\n- Planning the competition structure and quiz format.\n- Managing team registration and participant coordination.\n- Coordinating with university authorities, faculty members, judges, and invited guests.\n- Hosting the competition and serving as Quizmaster.\n- Overseeing the programme, prize distribution, and award presentation.\n\n**Organised by:** Leadership & Dialogue Forum, University of Nepal  \n**Role:** President, Event Organiser & Quizmaster  \n**Date:** 25 November 2026  \n**Venue:** SAST Seminar Hall, University of Nepal",
-    "images": [
-      "/uploads/1796136321528-screenshot-88-.png",
-      "/uploads/1796136462077-927917247_122211934844874725_2464281349479471161_n.jpg",
-      "/uploads/1796136594371-6d8edea2-b7bf-4f6a-848e-ccf427c94e27.jpg"
-    ],
-    "order": 25
-  },
-  {
     "id": "unepal-1",
     "groups": [
       "unepal"
@@ -549,7 +527,7 @@
     "images": [
       "/journey/unepal/ladf.png"
     ],
-    "order": 26
+    "order": 25
   },
   {
     "id": "leadership-1",
@@ -567,7 +545,7 @@
     "images": [
       "/journey/unepal/ladf.png"
     ],
-    "order": 27
+    "order": 26
   },
   {
     "id": "leadership-6",
@@ -586,7 +564,7 @@
       "/journey/swsss/management-club/1.png",
       "/journey/swsss/management-club/2.jpg"
     ],
-    "order": 28
+    "order": 27
   },
   {
     "id": "leadership-3",
@@ -606,7 +584,7 @@
       "/journey/leadership/school-president/2.jpg",
       "/journey/leadership/school-president/3.jpg"
     ],
-    "order": 29
+    "order": 28
   },
   {
     "id": "leadership-2",
@@ -625,7 +603,7 @@
       "/journey/leadership/headboy/1.jpg",
       "/journey/leadership/headboy/2.jpg"
     ],
-    "order": 30
+    "order": 29
   },
   {
     "id": "leadership-4",
@@ -643,7 +621,7 @@
     "images": [
       "/journey/leadership/secretary-general/1.jpg"
     ],
-    "order": 31
+    "order": 30
   },
   {
     "id": "leadership-5",
@@ -664,7 +642,7 @@
       "/journey/swsss/others/cr11.jpg",
       "/journey/swsss/others/cr12.jpg"
     ],
-    "order": 32
+    "order": 31
   },
   {
     "id": "public-speaking-1",
@@ -683,7 +661,7 @@
       "/journey/leadership/research/3.jpg"
     ],
     "result": "",
-    "order": 33
+    "order": 32
   },
   {
     "id": "public-speaking-2",
@@ -705,7 +683,7 @@
       "/journey/leadership/student-teacher/last.jpg"
     ],
     "result": "",
-    "order": 34
+    "order": 33
   },
   {
     "id": "public-speaking-3",
@@ -727,7 +705,7 @@
       "/journey/leadership/personality-seminar/7.jpg"
     ],
     "result": "",
-    "order": 35
+    "order": 34
   },
   {
     "id": "public-speaking-4",
@@ -750,7 +728,7 @@
       "/journey/leadership/management-quiz/mgmtquiz.jpg"
     ],
     "result": "",
-    "order": 36
+    "order": 35
   },
   {
     "id": "public-speaking-5",
@@ -769,7 +747,7 @@
       "/journey/leadership/student-teacher/2.jpg"
     ],
     "result": "",
-    "order": 37
+    "order": 36
   },
   {
     "id": "innovation-1",
@@ -788,7 +766,7 @@
       "/journey/leadership/bnks-pitchdesk/2.jpg"
     ],
     "result": "",
-    "order": 38
+    "order": 37
   },
   {
     "id": "innovation-2",
@@ -808,7 +786,7 @@
       "/journey/leadership/ivc-igb/3.jpg"
     ],
     "result": "",
-    "order": 39
+    "order": 38
   },
   {
     "id": "community-service-1",
@@ -829,7 +807,7 @@
       "/journey/leadership/manohar/3.jpg"
     ],
     "result": "",
-    "order": 40
+    "order": 39
   },
   {
     "id": "community-service-2",
@@ -849,7 +827,7 @@
       "/journey/leadership/blood-donation/3.jpg"
     ],
     "result": "",
-    "order": 41
+    "order": 40
   },
   {
     "id": "community-service-3",
@@ -869,7 +847,7 @@
       "/journey/leadership/work/4.jpg"
     ],
     "result": "",
-    "order": 42
+    "order": 41
   },
   {
     "id": "community-service-4",
@@ -890,7 +868,7 @@
       "/journey/leadership/clean-air-run/4.jpg"
     ],
     "result": "",
-    "order": 43
+    "order": 42
   },
   {
     "id": "community-service-5",
@@ -911,7 +889,7 @@
     "result": "",
     "organizer": "",
     "location": "",
-    "order": 44
+    "order": 43
   },
   {
     "id": "unepal-2",
@@ -929,6 +907,6 @@
     "images": [
       "/journey/unepal.webp"
     ],
-    "order": 45
+    "order": 44
   }
 ]
