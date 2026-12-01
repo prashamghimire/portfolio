@@ -54,14 +54,14 @@ export default function AchievementCard({
 
           {hasImages ? (
 
-            <div className="relative">
+            <div className="relative w-full aspect-square overflow-hidden rounded-2xl bg-slate-100">
 
               <Image
                 src={achievement.images[currentImage]}
-                alt={achievement.title}
-                width={500}
-                height={500}
-                className="w-full aspect-square rounded-2xl object-cover"
+                alt={`${achievement.title} — image ${currentImage + 1} of ${achievement.images.length}`}
+                fill
+                sizes="(min-width: 768px) 288px, 90vw"
+                className="object-contain p-2"
               />
 
               {achievement.images.length > 1 && (
@@ -70,19 +70,19 @@ export default function AchievementCard({
 
                   <button
                     onClick={previousImage}
-                    className="absolute left-3 top-1/2 -translate-y-1/2 h-9 w-9 rounded-full bg-white/90 hover:bg-white"
+                    className="absolute left-3 top-1/2 -translate-y-1/2 h-9 w-9 rounded-full border border-slate-200 bg-white/95 shadow hover:bg-white"
                   >
                     ◀
                   </button>
 
                   <button
                     onClick={nextImage}
-                    className="absolute right-3 top-1/2 -translate-y-1/2 h-9 w-9 rounded-full bg-white/90 hover:bg-white"
+                    className="absolute right-3 top-1/2 -translate-y-1/2 h-9 w-9 rounded-full border border-slate-200 bg-white/95 shadow hover:bg-white"
                   >
                     ▶
                   </button>
 
-                  <div className="absolute bottom-3 left-1/2 -translate-x-1/2 flex gap-2">
+                  <div className="absolute bottom-3 left-1/2 flex -translate-x-1/2 gap-2 rounded-full bg-slate-900/10 px-2 py-1.5">
 
                     {achievement.images.map((_, index) => (
 
@@ -107,7 +107,7 @@ export default function AchievementCard({
 
           ) : (
 
-            <div className="aspect-square rounded-2xl bg-slate-200 flex items-center justify-center text-slate-500">
+            <div className="aspect-square rounded-2xl bg-slate-100 flex items-center justify-center text-slate-400">
 
               No Image
 
