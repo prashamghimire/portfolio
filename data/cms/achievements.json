@@ -14,7 +14,8 @@
     "description": "This was the very first certificate I received in my academic journey. Although it was an inter-house competition during Class 3, it remains one of my most treasured achievements because it marked the beginning of my confidence in participating in competitions.",
     "images": [
       "/journey/lunar/spelling/1.jpg"
-    ]
+    ],
+    "order": 0
   },
   {
     "id": "lunar-2",
@@ -42,7 +43,8 @@
       "/journey/lunar/dgic2075/10.jpeg",
       "/journey/lunar/dgic2075/12.jpeg",
       "/journey/lunar/dgic2075/11.jpg"
-    ]
+    ],
+    "order": 1
   },
   {
     "id": "lunar-3",
@@ -60,7 +62,8 @@
     "images": [
       "/journey/lunar/dgic2076/1.jpg",
       "/journey/lunar/dgic2076/2.jpg"
-    ]
+    ],
+    "order": 2
   },
   {
     "id": "lunar-4",
@@ -78,7 +81,8 @@
     "images": [
       "/journey/lunar/pabsan2077/1.jpeg",
       "/journey/lunar/pabsan2077/2.jpg"
-    ]
+    ],
+    "order": 3
   },
   {
     "id": "lunar-5",
@@ -97,7 +101,8 @@
     ],
     "result": "",
     "organizer": "",
-    "location": ""
+    "location": "",
+    "order": 4
   },
   {
     "id": "lunar-6",
@@ -114,7 +119,8 @@
     "description": "Completed Basic Level Education (BLE) with a GPA of 3.78, concluding eleven memorable years at Lunar English Boarding School.",
     "images": [
       "/journey/lunar/ble/gradesheet.jpg"
-    ]
+    ],
+    "order": 5
   },
   {
     "id": "navajeewan-1",
@@ -133,7 +139,8 @@
       "/journey/navajeewan/dgic2078/1.jpeg",
       "/journey/navajeewan/dgic2078/2.jpeg",
       "/journey/navajeewan/dgic2078/3.jpg"
-    ]
+    ],
+    "order": 6
   },
   {
     "id": "navajeewan-2",
@@ -154,7 +161,8 @@
       "/journey/navajeewan/pabsan2079/3.jpeg",
       "/journey/navajeewan/pabsan2079/4.jpeg",
       "/journey/navajeewan/pabsan2079/5.jpeg"
-    ]
+    ],
+    "order": 7
   },
   {
     "id": "navajeewan-3",
@@ -172,7 +180,8 @@
     "images": [
       "/journey/navajeewan/headboy/1.jpg",
       "/journey/navajeewan/headboy/2.jpg"
-    ]
+    ],
+    "order": 8
   },
   {
     "id": "navajeewan-4",
@@ -189,7 +198,8 @@
     "description": "Alongside serving as School Headboy, I was elected Secretary General of the Navajeewan Children's Club, contributing to student activities, meetings and various school programs.",
     "images": [
       "/journey/navajeewan/sg/1.jpg"
-    ]
+    ],
+    "order": 9
   },
   {
     "id": "navajeewan-5",
@@ -206,7 +216,8 @@
     "images": [
       "/journey/navajeewan/quiz-volunteer/1.jpg"
     ],
-    "result": ""
+    "result": "",
+    "order": 10
   },
   {
     "id": "navajeewan-6",
@@ -223,7 +234,8 @@
     "description": "For the second consecutive year representing Navajeewan School & College, our team secured Second Position in the 6th Valley-wide Inter-school Quiz Contest.",
     "images": [
       "/journey/navajeewan/dgic2079/1.jpg"
-    ]
+    ],
+    "order": 11
   },
   {
     "id": "navajeewan-7",
@@ -240,7 +252,8 @@
     "description": "Together with my teammate Sushil, I secured Third Position in the Boys' Doubles category of the 6th Aruni Cup Inter-school Table Tennis Tournament.",
     "images": [
       "/journey/navajeewan/aruni-cup/1.jpg"
-    ]
+    ],
+    "order": 12
   },
   {
     "id": "navajeewan-8",
@@ -258,7 +271,8 @@
     "images": [
       "/journey/navajeewan/school-president/1.jpg",
       "/journey/navajeewan/school-president/2.jpg"
-    ]
+    ],
+    "order": 13
   },
   {
     "id": "navajeewan-9",
@@ -276,7 +290,8 @@
     "images": [
       "/journey/navajeewan/seequiz/1.jpg",
       "/journey/navajeewan/seequiz/2.jpg"
-    ]
+    ],
+    "order": 14
   },
   {
     "id": "navajeewan-10",
@@ -297,7 +312,8 @@
     ],
     "result": "",
     "organizer": "",
-    "location": ""
+    "location": "",
+    "order": 15
   },
   {
     "id": "navajeewan-11",
@@ -314,7 +330,8 @@
     "description": "Completed SEE with a GPA of 3.64, concluding two unforgettable years at Navajeewan School & College filled with leadership, competitions and personal growth.",
     "images": [
       "/journey/navajeewan/see/1.jpg"
-    ]
+    ],
+    "order": 16
   },
   {
     "id": "swsss-1",
@@ -332,7 +349,8 @@
     "images": [
       "/journey/swsss/management-club/1.png",
       "/journey/swsss/management-club/2.jpg"
-    ]
+    ],
+    "order": 17
   },
   {
     "id": "swsss-2",
@@ -353,7 +371,8 @@
       "/journey/swsss/seminar/3.jpg",
       "/journey/swsss/seminar/4.jpg",
       "/journey/swsss/seminar/7.jpg"
-    ]
+    ],
+    "order": 18
   },
   {
     "id": "swsss-3",
@@ -375,7 +394,8 @@
       "/journey/swsss/quiz/4.jpg",
       "/journey/swsss/quiz/5.jpg",
       "/journey/swsss/quiz/mgmtquiz.jpg"
-    ]
+    ],
+    "order": 19
   },
   {
     "id": "swsss-4",
@@ -393,7 +413,8 @@
     "images": [
       "/journey/swsss/student-teacher/1.png",
       "/journey/swsss/student-teacher/2.jpg"
-    ]
+    ],
+    "order": 20
   },
   {
     "id": "swsss-5",
@@ -413,7 +434,8 @@
       "/journey/swsss/mun-delegate/2.jpg",
       "/journey/swsss/mun-delegate/3.jpg",
       "/journey/swsss/mun-delegate/5.jpg"
-    ]
+    ],
+    "order": 21
   },
   {
     "id": "swsss-6",
@@ -435,7 +457,8 @@
       "/journey/swsss/mun-vicechair/4th.jpg",
       "/journey/swsss/mun-vicechair/1.jpg",
       "/journey/swsss/mun-vicechair/2.jpg"
-    ]
+    ],
+    "order": 22
   },
   {
     "id": "swsss-7",
@@ -467,7 +490,8 @@
     ],
     "result": "",
     "organizer": "",
-    "location": ""
+    "location": "",
+    "order": 23
   },
   {
     "id": "swsss-8",
@@ -484,7 +508,30 @@
     "description": "Completed my +2 education in the Management stream at Southwestern State Secondary School. These two years shaped my leadership, communication and management skills while preparing me for higher education.",
     "images": [
       "/journey/swsss/plus2/1.jpg"
-    ]
+    ],
+    "order": 24
+  },
+  {
+    "id": "ach-1796135770123",
+    "groups": [
+      "unepal",
+      "leadership",
+      "public-speaking"
+    ],
+    "title": "Event Organiser & Host – 1st UNepal Polymath Championship: General Knowledge Olympiad – 2026",
+    "category": "Academic Event · Competition · Leadership",
+    "date": "2026-11-25",
+    "result": "",
+    "organizer": "Leadership & Dialogue Forum, UNepal",
+    "location": "SAST Seminar Hall, University of Nepal, Lazimpat, Kathmandu, Nepal",
+    "summary": "Organised and hosted the 1st UNepal Polymath Championship: General Knowledge Olympiad – 2026, a university-level general knowledge competition organised by the Leadership & Dialogue Forum, University of Nepal. I got the privilege to lead the event's planning, coordination, and execution, and served as the event host and quizmaster.",
+    "description": "The **1st UNepal Polymath Championship: General Knowledge Olympiad – 2026** was organised by the Leadership & Dialogue Forum, University of Nepal, on 25 November 2026 at the SAST Seminar Hall.\n\nAs the President of the Leadership & Dialogue Forum, I took the initiative to organise and coordinate this inaugural university-level academic competition, serving as its Event Organiser and Quizmaster.\n\nThe competition was designed to foster intellectual curiosity, general knowledge, critical thinking, teamwork, and healthy competition among undergraduate students of the University of Nepal.\n\nThe championship featured a written multiple-choice screening round, through which six teams qualified for the Grand Finale. The event brought together students, university leadership, faculty members, and distinguished guests to celebrate knowledge, intellectual engagement, and academic excellence.\n\nMy responsibilities included:\n\n- Conceptualising and coordinating the championship.\n- Planning the competition structure and quiz format.\n- Managing team registration and participant coordination.\n- Coordinating with university authorities, faculty members, judges, and invited guests.\n- Hosting the competition and serving as Quizmaster.\n- Overseeing the programme, prize distribution, and award presentation.\n\n**Organised by:** Leadership & Dialogue Forum, University of Nepal  \n**Role:** President, Event Organiser & Quizmaster  \n**Date:** 25 November 2026  \n**Venue:** SAST Seminar Hall, University of Nepal",
+    "images": [
+      "/uploads/1796136321528-screenshot-88-.png",
+      "/uploads/1796136462077-927917247_122211934844874725_2464281349479471161_n.jpg",
+      "/uploads/1796136594371-6d8edea2-b7bf-4f6a-848e-ccf427c94e27.jpg"
+    ],
+    "order": 25
   },
   {
     "id": "unepal-1",
@@ -501,24 +548,8 @@
     "description": "Being elected as the President of the Leadership & Dialogue Forum remains one of the biggest milestones of my life. This responsibility transformed my confidence, leadership skills, communication abilities and decision-making. I represented the students, coordinated numerous school activities and learned how to lead with responsibility.",
     "images": [
       "/journey/unepal/ladf.png"
-    ]
-  },
-  {
-    "id": "unepal-2",
-    "groups": [
-      "unepal"
     ],
-    "title": "Bachelor of Arts in Psychology - University of Nepal",
-    "category": "Higher Education",
-    "date": "2083 B.S. – Present",
-    "result": "Awaiting Graduation",
-    "organizer": "University of Nepal",
-    "location": "Sano Gaucharan, Kathmandu",
-    "summary": "Started my Bachelor's degree in Psychology at the University of Nepal, focusing on human behavior, cognition, and mental processes.",
-    "description": "After completing my +2 education, I joined University of Nepal to pursue a Bachelor of Arts in Psychology.",
-    "images": [
-      "/journey/unepal.webp"
-    ]
+    "order": 26
   },
   {
     "id": "leadership-1",
@@ -535,25 +566,27 @@
     "description": "Being elected as the President of the Leadership & Dialogue Forum remains one of the biggest milestones of my life. This responsibility transformed my confidence, leadership skills, communication abilities and decision-making. I represented the students, coordinated numerous school activities and learned how to lead with responsibility.",
     "images": [
       "/journey/unepal/ladf.png"
-    ]
+    ],
+    "order": 27
   },
   {
-    "id": "leadership-2",
+    "id": "leadership-6",
     "groups": [
       "leadership"
     ],
-    "title": "School Head Boy",
+    "title": "President, SWSC Management Club",
     "category": "Leadership",
-    "date": "2079 B.S. (2022/23)",
-    "result": "Elected",
-    "organizer": "Navajeewan School & College",
+    "date": "2025–2026",
+    "result": "President",
+    "organizer": "Southwestern State College",
     "location": "Kathmandu",
-    "summary": "Served as the School Head Boy during my SEE year.",
-    "description": "Being elected as the School Head Boy remains one of the biggest milestones of my life. This responsibility transformed my confidence, leadership skills, communication abilities and decision-making. I represented the students, coordinated numerous school activities and learned how to lead with responsibility.",
+    "summary": "Led the SWSC Management Club throughout the academic year.",
+    "description": "Serving as the President of the SWSC Management Club gave me opportunities to organise seminars, competitions and academic programmes while working with an energetic executive committee and representing management students.",
     "images": [
-      "/journey/leadership/headboy/1.jpg",
-      "/journey/leadership/headboy/2.jpg"
-    ]
+      "/journey/swsss/management-club/1.png",
+      "/journey/swsss/management-club/2.jpg"
+    ],
+    "order": 28
   },
   {
     "id": "leadership-3",
@@ -572,7 +605,27 @@
       "/journey/leadership/school-president/1.jpg",
       "/journey/leadership/school-president/2.jpg",
       "/journey/leadership/school-president/3.jpg"
-    ]
+    ],
+    "order": 29
+  },
+  {
+    "id": "leadership-2",
+    "groups": [
+      "leadership"
+    ],
+    "title": "School Head Boy",
+    "category": "Leadership",
+    "date": "2079 B.S. (2022/23)",
+    "result": "Elected",
+    "organizer": "Navajeewan School & College",
+    "location": "Kathmandu",
+    "summary": "Served as the School Head Boy during my SEE year.",
+    "description": "Being elected as the School Head Boy remains one of the biggest milestones of my life. This responsibility transformed my confidence, leadership skills, communication abilities and decision-making. I represented the students, coordinated numerous school activities and learned how to lead with responsibility.",
+    "images": [
+      "/journey/leadership/headboy/1.jpg",
+      "/journey/leadership/headboy/2.jpg"
+    ],
+    "order": 30
   },
   {
     "id": "leadership-4",
@@ -589,7 +642,8 @@
     "description": "As Secretary General, I worked closely with fellow student leaders in organising programmes, coordinating club activities and representing student interests within the school community.",
     "images": [
       "/journey/leadership/secretary-general/1.jpg"
-    ]
+    ],
+    "order": 31
   },
   {
     "id": "leadership-5",
@@ -609,25 +663,8 @@
       "/journey/swsss/others/11cr.jpg",
       "/journey/swsss/others/cr11.jpg",
       "/journey/swsss/others/cr12.jpg"
-    ]
-  },
-  {
-    "id": "leadership-6",
-    "groups": [
-      "leadership"
     ],
-    "title": "President, SWSC Management Club",
-    "category": "Leadership",
-    "date": "2025–2026",
-    "result": "President",
-    "organizer": "Southwestern State College",
-    "location": "Kathmandu",
-    "summary": "Led the SWSC Management Club throughout the academic year.",
-    "description": "Serving as the President of the SWSC Management Club gave me opportunities to organise seminars, competitions and academic programmes while working with an energetic executive committee and representing management students.",
-    "images": [
-      "/journey/swsss/management-club/1.png",
-      "/journey/swsss/management-club/2.jpg"
-    ]
+    "order": 32
   },
   {
     "id": "public-speaking-1",
@@ -645,7 +682,8 @@
       "/journey/leadership/research/1.jpg",
       "/journey/leadership/research/3.jpg"
     ],
-    "result": ""
+    "result": "",
+    "order": 33
   },
   {
     "id": "public-speaking-2",
@@ -666,7 +704,8 @@
       "/journey/leadership/student-teacher/lastt.jpg",
       "/journey/leadership/student-teacher/last.jpg"
     ],
-    "result": ""
+    "result": "",
+    "order": 34
   },
   {
     "id": "public-speaking-3",
@@ -687,7 +726,8 @@
       "/journey/leadership/personality-seminar/4.jpg",
       "/journey/leadership/personality-seminar/7.jpg"
     ],
-    "result": ""
+    "result": "",
+    "order": 35
   },
   {
     "id": "public-speaking-4",
@@ -709,7 +749,8 @@
       "/journey/leadership/management-quiz/5.jpg",
       "/journey/leadership/management-quiz/mgmtquiz.jpg"
     ],
-    "result": ""
+    "result": "",
+    "order": 36
   },
   {
     "id": "public-speaking-5",
@@ -727,7 +768,8 @@
       "/journey/leadership/student-teacher/1.png",
       "/journey/leadership/student-teacher/2.jpg"
     ],
-    "result": ""
+    "result": "",
+    "order": 37
   },
   {
     "id": "innovation-1",
@@ -745,7 +787,8 @@
       "/journey/leadership/bnks-pitchdesk/2nd.png",
       "/journey/leadership/bnks-pitchdesk/2.jpg"
     ],
-    "result": ""
+    "result": "",
+    "order": 38
   },
   {
     "id": "innovation-2",
@@ -764,7 +807,8 @@
       "/journey/leadership/ivc-igb/2.jpg",
       "/journey/leadership/ivc-igb/3.jpg"
     ],
-    "result": ""
+    "result": "",
+    "order": 39
   },
   {
     "id": "community-service-1",
@@ -784,7 +828,8 @@
       "/journey/leadership/manohar/2.jpg",
       "/journey/leadership/manohar/3.jpg"
     ],
-    "result": ""
+    "result": "",
+    "order": 40
   },
   {
     "id": "community-service-2",
@@ -803,7 +848,8 @@
       "/journey/leadership/blood-donation/2.jpg",
       "/journey/leadership/blood-donation/3.jpg"
     ],
-    "result": ""
+    "result": "",
+    "order": 41
   },
   {
     "id": "community-service-3",
@@ -822,7 +868,8 @@
       "/journey/leadership/work/3.jpg",
       "/journey/leadership/work/4.jpg"
     ],
-    "result": ""
+    "result": "",
+    "order": 42
   },
   {
     "id": "community-service-4",
@@ -842,7 +889,8 @@
       "/journey/leadership/clean-air-run/3.jpg",
       "/journey/leadership/clean-air-run/4.jpg"
     ],
-    "result": ""
+    "result": "",
+    "order": 43
   },
   {
     "id": "community-service-5",
@@ -862,27 +910,25 @@
     ],
     "result": "",
     "organizer": "",
-    "location": ""
+    "location": "",
+    "order": 44
   },
   {
-    "id": "ach-1796135770123",
+    "id": "unepal-2",
     "groups": [
-      "unepal",
-      "leadership",
-      "public-speaking"
+      "unepal"
     ],
-    "title": "Event Organiser & Host – 1st UNepal Polymath Championship: General Knowledge Olympiad – 2026",
-    "category": "Academic Event · Competition · Leadership",
-    "date": "2026-11-25",
-    "result": "",
-    "organizer": "Leadership & Dialogue Forum, UNepal",
-    "location": "SAST Seminar Hall, University of Nepal, Lazimpat, Kathmandu, Nepal",
-    "summary": "Organised and hosted the 1st UNepal Polymath Championship: General Knowledge Olympiad – 2026, a university-level general knowledge competition organised by the Leadership & Dialogue Forum, University of Nepal. I got the privilege to lead the event's planning, coordination, and execution, and served as the event host and quizmaster.",
-    "description": "The **1st UNepal Polymath Championship: General Knowledge Olympiad – 2026** was organised by the Leadership & Dialogue Forum, University of Nepal, on 25 November 2026 at the SAST Seminar Hall.\n\nAs the President of the Leadership & Dialogue Forum, I took the initiative to organise and coordinate this inaugural university-level academic competition, serving as its Event Organiser and Quizmaster.\n\nThe competition was designed to foster intellectual curiosity, general knowledge, critical thinking, teamwork, and healthy competition among undergraduate students of the University of Nepal.\n\nThe championship featured a written multiple-choice screening round, through which six teams qualified for the Grand Finale. The event brought together students, university leadership, faculty members, and distinguished guests to celebrate knowledge, intellectual engagement, and academic excellence.\n\nMy responsibilities included:\n\n- Conceptualising and coordinating the championship.\n- Planning the competition structure and quiz format.\n- Managing team registration and participant coordination.\n- Coordinating with university authorities, faculty members, judges, and invited guests.\n- Hosting the competition and serving as Quizmaster.\n- Overseeing the programme, prize distribution, and award presentation.\n\n**Organised by:** Leadership & Dialogue Forum, University of Nepal  \n**Role:** President, Event Organiser & Quizmaster  \n**Date:** 25 November 2026  \n**Venue:** SAST Seminar Hall, University of Nepal",
+    "title": "Bachelor of Arts in Psychology - University of Nepal",
+    "category": "Higher Education",
+    "date": "2083 B.S. – Present",
+    "result": "Awaiting Graduation",
+    "organizer": "University of Nepal",
+    "location": "Sano Gaucharan, Kathmandu",
+    "summary": "Started my Bachelor's degree in Psychology at the University of Nepal, focusing on human behavior, cognition, and mental processes.",
+    "description": "After completing my +2 education, I joined University of Nepal to pursue a Bachelor of Arts in Psychology.",
     "images": [
-      "/uploads/1796136321528-screenshot-88-.png",
-      "/uploads/1796136462077-927917247_122211934844874725_2464281349479471161_n.jpg",
-      "/uploads/1796136594371-6d8edea2-b7bf-4f6a-848e-ccf427c94e27.jpg"
-    ]
+      "/journey/unepal.webp"
+    ],
+    "order": 45
   }
 ]
