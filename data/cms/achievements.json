@@ -1,23 +1,5 @@
 [
   {
-    "id": "lunar-1",
-    "groups": [
-      "lunar"
-    ],
-    "title": "Inter-house Spelling Competition",
-    "category": "Competition",
-    "date": "2073 B.S.",
-    "result": "Second Position",
-    "organizer": "Lunar English Boarding School",
-    "location": "Kathmandu, Nepal",
-    "summary": "The first certificate and achievement of my life.",
-    "description": "This was the very first certificate I received in my academic journey. Although it was an inter-house competition during Class 3, it remains one of my most treasured achievements because it marked the beginning of my confidence in participating in competitions.",
-    "images": [
-      "/journey/lunar/spelling/1.jpg"
-    ],
-    "order": 0
-  },
-  {
     "id": "lunar-2",
     "groups": [
       "lunar"
@@ -44,7 +26,7 @@
       "/journey/lunar/dgic2075/12.jpeg",
       "/journey/lunar/dgic2075/11.jpg"
     ],
-    "order": 1
+    "order": 0
   },
   {
     "id": "lunar-3",
@@ -63,7 +45,7 @@
       "/journey/lunar/dgic2076/1.jpg",
       "/journey/lunar/dgic2076/2.jpg"
     ],
-    "order": 2
+    "order": 1
   },
   {
     "id": "lunar-4",
@@ -82,7 +64,7 @@
       "/journey/lunar/pabsan2077/1.jpeg",
       "/journey/lunar/pabsan2077/2.jpg"
     ],
-    "order": 3
+    "order": 2
   },
   {
     "id": "lunar-5",
@@ -102,7 +84,7 @@
     "result": "",
     "organizer": "",
     "location": "",
-    "order": 4
+    "order": 3
   },
   {
     "id": "lunar-6",
@@ -119,6 +101,24 @@
     "description": "Completed Basic Level Education (BLE) with a GPA of 3.78, concluding eleven memorable years at Lunar English Boarding School.",
     "images": [
       "/journey/lunar/ble/gradesheet.jpg"
+    ],
+    "order": 4
+  },
+  {
+    "id": "lunar-1",
+    "groups": [
+      "lunar"
+    ],
+    "title": "Inter-house Spelling Competition",
+    "category": "Competition",
+    "date": "2073 B.S.",
+    "result": "Second Position",
+    "organizer": "Lunar English Boarding School",
+    "location": "Kathmandu, Nepal",
+    "summary": "The first certificate and achievement of my life.",
+    "description": "This was the very first certificate I received in my academic journey. Although it was an inter-house competition during Class 3, it remains one of my most treasured achievements because it marked the beginning of my confidence in participating in competitions.",
+    "images": [
+      "/journey/lunar/spelling/1.jpg"
     ],
     "order": 5
   },
@@ -398,25 +398,6 @@
     "order": 19
   },
   {
-    "id": "swsss-4",
-    "groups": [
-      "swsss"
-    ],
-    "title": "Student as a Teacher",
-    "category": "Teaching",
-    "date": "November 2025",
-    "result": "Participant",
-    "organizer": "Southwestern State Secondary School",
-    "location": "Kathmandu",
-    "summary": "Participated in the Student as a Teacher Programme.",
-    "description": "I voluntarily participated in the Student as a Teacher Programme, preparing and delivering classroom lessons while gaining first-hand teaching and presentation experience.",
-    "images": [
-      "/journey/swsss/student-teacher/1.png",
-      "/journey/swsss/student-teacher/2.jpg"
-    ],
-    "order": 20
-  },
-  {
     "id": "swsss-5",
     "groups": [
       "swsss"
@@ -435,7 +416,7 @@
       "/journey/swsss/mun-delegate/3.jpg",
       "/journey/swsss/mun-delegate/5.jpg"
     ],
-    "order": 21
+    "order": 20
   },
   {
     "id": "swsss-6",
@@ -457,6 +438,25 @@
       "/journey/swsss/mun-vicechair/4th.jpg",
       "/journey/swsss/mun-vicechair/1.jpg",
       "/journey/swsss/mun-vicechair/2.jpg"
+    ],
+    "order": 21
+  },
+  {
+    "id": "swsss-4",
+    "groups": [
+      "swsss"
+    ],
+    "title": "Student as a Teacher",
+    "category": "Teaching",
+    "date": "November 2025",
+    "result": "Participant",
+    "organizer": "Southwestern State Secondary School",
+    "location": "Kathmandu",
+    "summary": "Participated in the Student as a Teacher Programme.",
+    "description": "I voluntarily participated in the Student as a Teacher Programme, preparing and delivering classroom lessons while gaining first-hand teaching and presentation experience.",
+    "images": [
+      "/journey/swsss/student-teacher/1.png",
+      "/journey/swsss/student-teacher/2.jpg"
     ],
     "order": 22
   },
