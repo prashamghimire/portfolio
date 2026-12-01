@@ -56,8 +56,8 @@ Create a fine-grained PAT at https://github.com/settings/personal-access-tokens 
 
 1. Visit `https://<your-domain>/admin`.
 2. Enter the shared password.
-3. **Achievements** tab: see cards grouped by page, add new ones, edit or delete existing ones, upload images, then click **Save changes**.
-4. **Writings** tab: add, edit or delete writings. The body is Markdown. Set `Featured` to show a writing in Editor's Picks. Click **Save changes**.
+3. **Achievements** tab: see cards grouped by page, add new ones, edit or delete existing ones, upload images, then click **Save changes**. Drag a card by the handle on the left (or use the ↑/↓ buttons) to decide which appears at the top. The order applies everywhere that card is shown.
+4. **Writings** tab: add, edit or delete writings. Drag to set the order used in Editor's Picks, the writing list, and the archive. The body is Markdown. Set `Featured` to show a writing in Editor's Picks. Click **Save changes**.
 5. Wait for the Vercel deployment to finish before checking the public site.
 
 ### Writing fields

@@ -19,9 +19,17 @@ interface AdminPanelProps {
   initialWritings: Writing[];
 }
 
+function withOrder<T extends { id: string; order?: number }>(items: T[]): T[] {
+  return items.map((item, index) => ({
+    ...item,
+    order: item.order ?? index,
+  }));
+}
+
 function newAchievement(): Achievement {
   return {
     id: `ach-${Date.now()}`,
+    order: 0,
     groups: ["lunar"],
     title: "",
     category: "",
@@ -38,6 +46,7 @@ function newAchievement(): Achievement {
 function newWriting(): Writing {
   return {
     id: `writing-${Date.now()}`,
+    order: 0,
     title: "",
     slug: "",
     category: "Article",
@@ -87,9 +96,12 @@ export default function AdminPanel({
   const [authenticated, setAuthenticated] = useState(initialAuthenticated);
   const [password, setPassword] = useState("");
   const [tab, setTab] = useState<Tab>("achievements");
-  const [achievements, setAchievements] =
-    useState<Achievement[]>(initialAchievements);
-  const [writings, setWritings] = useState<Writing[]>(initialWritings);
+  const [achievements, setAchievements] = useState<Achievement[]>(() =>
+    withOrder(initialAchievements)
+  );
+  const [writings, setWritings] = useState<Writing[]>(() =>
+    withOrder(initialWritings)
+  );
   const [editingAchievement, setEditingAchievement] =
     useState<Achievement | null>(null);
   const [editingWriting, setEditingWriting] = useState<Writing | null>(null);
@@ -110,8 +122,8 @@ export default function AdminPanel({
         fetch("/api/cms/writings"),
       ]);
       if (!aRes.ok || !wRes.ok) throw new Error("Could not load content.");
-      setAchievements(await aRes.json());
-      setWritings(await wRes.json());
+      setAchievements(withOrder(await aRes.json()));
+      setWritings(withOrder(await wRes.json()));
     } catch (error) {
       notify("error", (error as Error).message);
     } finally {
@@ -332,7 +344,7 @@ export default function AdminPanel({
                 ? prev.map((item) =>
                     item.id === updated.id ? updated : item
                   )
-                : [...prev, updated]
+                : [...prev, { ...updated, order: prev.length }]
             );
           }}
           onClose={() => setEditingAchievement(null)}
@@ -349,7 +361,7 @@ export default function AdminPanel({
                 ? prev.map((item) =>
                     item.id === updated.id ? updated : item
                   )
-                : [...prev, updated]
+                : [...prev, { ...updated, order: prev.length }]
             );
           }}
           onClose={() => setEditingWriting(null)}
@@ -361,6 +373,100 @@ export default function AdminPanel({
 }
 
 type UploadFn = (file: File, onUrl: (url: string) => void) => Promise<void>;
+
+function SortableList<T extends { id: string }>({
+  items,
+  onReorder,
+  renderItem,
+}: {
+  items: T[];
+  onReorder: (ordered: T[]) => void;
+  renderItem: (item: T, index: number) => React.ReactNode;
+}) {
+  const [draggedId, setDraggedId] = useState<string | null>(null);
+  const [overId, setOverId] = useState<string | null>(null);
+
+  function move(from: number, to: number) {
+    if (from < 0 || to < 0 || from === to || from >= items.length) return;
+    const next = [...items];
+    const [moved] = next.splice(from, 1);
+    next.splice(to, 0, moved);
+    onReorder(next);
+  }
+
+  return (
+    <ul className="divide-y divide-slate-100">
+      {items.map((item, index) => (
+        <li
+          key={item.id}
+          draggable
+          onDragStart={(event) => {
+            setDraggedId(item.id);
+            event.dataTransfer.effectAllowed = "move";
+            event.dataTransfer.setData("text/plain", item.id);
+          }}
+          onDragOver={(event) => {
+            event.preventDefault();
+            event.dataTransfer.dropEffect = "move";
+            setOverId(item.id);
+          }}
+          onDragLeave={() =>
+            setOverId((current) => (current === item.id ? null : current))
+          }
+          onDrop={(event) => {
+            event.preventDefault();
+            const fromId =
+              event.dataTransfer.getData("text/plain") || draggedId || "";
+            move(
+              items.findIndex((candidate) => candidate.id === fromId),
+              index
+            );
+            setDraggedId(null);
+            setOverId(null);
+          }}
+          onDragEnd={() => {
+            setDraggedId(null);
+            setOverId(null);
+          }}
+          className={`flex items-center gap-3 py-3 ${
+            draggedId === item.id ? "opacity-50" : ""
+          } ${overId === item.id && draggedId !== item.id ? "bg-yellow-50" : ""}`}
+        >
+          <span
+            aria-label="Drag to reorder"
+            title="Drag to reorder"
+            className="cursor-move select-none px-1 text-lg leading-none text-slate-400"
+          >
+            ⠿
+          </span>
+          <div className="min-w-0 flex-1">{renderItem(item, index)}</div>
+          <div className="flex shrink-0 gap-1">
+            <button
+              type="button"
+              aria-label="Move up"
+              title="Move up"
+              onClick={() => move(index, index - 1)}
+              disabled={index === 0}
+              className="rounded border border-slate-200 px-2 py-1 text-xs text-slate-600 hover:bg-slate-50 disabled:opacity-30"
+            >
+              ↑
+            </button>
+            <button
+              type="button"
+              aria-label="Move down"
+              title="Move down"
+              onClick={() => move(index, index + 1)}
+              disabled={index === items.length - 1}
+              className="rounded border border-slate-200 px-2 py-1 text-xs text-slate-600 hover:bg-slate-50 disabled:opacity-30"
+            >
+              ↓
+            </button>
+          </div>
+        </li>
+      ))}
+    </ul>
+  );
+}
 
 function AchievementsEditor({
   items,
@@ -375,6 +481,15 @@ function AchievementsEditor({
   setEditing: (item: Achievement | null) => void;
   saving: boolean;
 }) {
+  function reorderGroup(ordered: Achievement[]) {
+    const ids = new Set(ordered.map((item) => item.id));
+    let cursor = 0;
+    const next = items.map((item) =>
+      ids.has(item.id) ? ordered[cursor++] : item
+    );
+    onChange(next.map((item, index) => ({ ...item, order: index })));
+  }
+
   return (
     <section>
       <div className="mb-4 flex items-center gap-3">
@@ -393,6 +508,10 @@ function AchievementsEditor({
         </button>
         <span className="text-xs text-slate-500">{items.length} total</span>
       </div>
+      <p className="mb-4 text-xs text-slate-500">
+        Drag a card by the handle on the left to change its order. The order is
+        the same on every page where the card appears.
+      </p>
 
       <div className="space-y-6">
         {ACHIEVEMENT_GROUPS.map((group) => {
@@ -405,12 +524,11 @@ function AchievementsEditor({
               <h2 className="mb-3 font-semibold text-slate-900">
                 {group.label}
               </h2>
-              <ul className="divide-y divide-slate-100">
-                {groupItems.map((item) => (
-                  <li
-                    key={item.id}
-                    className="flex items-center justify-between py-3"
-                  >
+              <SortableList
+                items={groupItems}
+                onReorder={reorderGroup}
+                renderItem={(item) => (
+                  <div className="flex items-center justify-between gap-3">
                     <div className="min-w-0">
                       <p className="truncate text-sm font-medium text-slate-900">
                         {item.title || "(untitled)"}
@@ -419,7 +537,7 @@ function AchievementsEditor({
                         {item.category} · {item.date}
                       </p>
                     </div>
-                    <div className="flex gap-2">
+                    <div className="flex shrink-0 gap-2">
                       <button
                         onClick={() => setEditing(item)}
                         className="rounded border border-slate-300 px-2 py-1 text-xs text-slate-700 hover:bg-slate-50"
@@ -428,16 +546,23 @@ function AchievementsEditor({
                       </button>
                       <button
                         onClick={() =>
-                          onChange(items.filter((i) => i.id !== item.id))
+                          onChange(
+                            items
+                              .filter((candidate) => candidate.id !== item.id)
+                              .map((candidate, index) => ({
+                                ...candidate,
+                                order: index,
+                              }))
+                          )
                         }
                         className="rounded border border-red-200 px-2 py-1 text-xs text-red-600 hover:bg-red-50"
                       >
                         Delete
                       </button>
                     </div>
-                  </li>
-                ))}
-              </ul>
+                  </div>
+                )}
+              />
             </div>
           );
         })}
@@ -681,42 +806,57 @@ function WritingsEditor({
         </button>
         <span className="text-xs text-slate-500">{items.length} total</span>
       </div>
+      <p className="mb-4 text-xs text-slate-500">
+        Drag a writing by the handle on the left to decide which appears first.
+        This controls its position in Editor&apos;s Picks, the writing list, and
+        the archive.
+      </p>
 
       <div className="overflow-hidden rounded-xl bg-white shadow">
-        <ul className="divide-y divide-slate-100">
-          {items.map((item) => (
-            <li
-              key={item.id}
-              className="flex items-center justify-between px-5 py-3"
-            >
-              <div className="min-w-0">
-                <p className="truncate text-sm font-medium text-slate-900">
-                  {item.title || "(untitled)"}
-                </p>
-                <p className="truncate text-xs text-slate-500">
-                  {item.category} · {item.published}
-                  {item.featured && " · Featured"}
-                </p>
+        <div className="px-4">
+          <SortableList
+            items={items}
+            onReorder={(ordered) =>
+              onChange(ordered.map((item, index) => ({ ...item, order: index })))
+            }
+            renderItem={(item) => (
+              <div className="flex items-center justify-between gap-3">
+                <div className="min-w-0">
+                  <p className="truncate text-sm font-medium text-slate-900">
+                    {item.title || "(untitled)"}
+                  </p>
+                  <p className="truncate text-xs text-slate-500">
+                    {item.category} · {item.published}
+                    {item.featured && " · Featured"}
+                  </p>
+                </div>
+                <div className="flex shrink-0 gap-2">
+                  <button
+                    onClick={() => setEditing(item)}
+                    className="rounded border border-slate-300 px-2 py-1 text-xs text-slate-700 hover:bg-slate-50"
+                  >
+                    Edit
+                  </button>
+                  <button
+                    onClick={() =>
+                      onChange(
+                        items
+                          .filter((candidate) => candidate.id !== item.id)
+                          .map((candidate, index) => ({
+                            ...candidate,
+                            order: index,
+                          }))
+                      )
+                    }
+                    className="rounded border border-red-200 px-2 py-1 text-xs text-red-600 hover:bg-red-50"
+                  >
+                    Delete
+                  </button>
+                </div>
               </div>
-              <div className="flex gap-2">
-                <button
-                  onClick={() => setEditing(item)}
-                  className="rounded border border-slate-300 px-2 py-1 text-xs text-slate-700 hover:bg-slate-50"
-                >
-                  Edit
-                </button>
-                <button
-                  onClick={() =>
-                    onChange(items.filter((i) => i.id !== item.id))
-                  }
-                  className="rounded border border-red-200 px-2 py-1 text-xs text-red-600 hover:bg-red-50"
-                >
-                  Delete
-                </button>
-              </div>
-            </li>
-          ))}
-        </ul>
+            )}
+          />
+        </div>
       </div>
     </section>
   );

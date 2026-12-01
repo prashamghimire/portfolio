@@ -13,6 +13,7 @@ export type GroupId = (typeof ACHIEVEMENT_GROUPS)[number]["id"];
 
 export interface Achievement {
   id: string;
+  order?: number;
   groups: string[];
   title: string;
   category: string;
@@ -41,6 +42,7 @@ export const WRITING_CATEGORIES = [
 
 export interface Writing {
   id: string;
+  order?: number;
   title: string;
   slug: string;
   category: string;

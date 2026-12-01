@@ -6,6 +6,17 @@ import type { Achievement, Writing } from "./types";
 const cmsAchievements = achievementsJson as Achievement[];
 const cmsWritings = writingsJson as Writing[];
 
+function sortByOrder<T extends { order?: number }>(items: T[]): T[] {
+  return items
+    .map((item, index) => ({ item, index }))
+    .sort((a, b) => {
+      const orderA = a.item.order ?? a.index;
+      const orderB = b.item.order ?? b.index;
+      return orderA - orderB || a.index - b.index;
+    })
+    .map(({ item }) => item);
+}
+
 export interface PublicAchievement {
   title: string;
   category: string;
@@ -33,13 +44,14 @@ function toPublicAchievement(item: Achievement): PublicAchievement {
 }
 
 export function getAchievements(group: string): PublicAchievement[] {
-  return cmsAchievements
+  return sortByOrder(cmsAchievements)
     .filter((item) => item.groups.includes(group))
     .map(toPublicAchievement);
 }
 
 export interface PublicWriting {
   id: string;
+  order?: number;
   title: string;
   slug: string;
   category: Writing["category"];
@@ -56,8 +68,9 @@ export interface PublicWriting {
   content: string;
 }
 
-export const writings: PublicWriting[] = cmsWritings.map((item) => ({
+export const writings: PublicWriting[] = sortByOrder(cmsWritings).map((item) => ({
   id: item.id,
+  order: item.order,
   title: item.title,
   slug: item.slug,
   category: item.category as PublicWriting["category"],

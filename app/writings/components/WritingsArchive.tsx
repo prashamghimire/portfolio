@@ -47,12 +47,7 @@ export default function WritingsArchive() {
           matchesCategory &&
           matchesLanguage
         );
-      })
-      .sort(
-        (a, b) =>
-          new Date(b.published).getTime() -
-          new Date(a.published).getTime()
-      );
+      });
   }, [search, topic, category, language]);
 
   return (
