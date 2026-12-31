@@ -645,6 +645,24 @@
     "order": 31
   },
   {
+    "id": "ach-1798722031526",
+    "order": 32,
+    "groups": [
+      "public-speaking"
+    ],
+    "title": "Book Review Podcast (The Power of Mindset by Dr Rajendra KC)",
+    "category": "Podcast Appearance",
+    "date": "Oct 12, 2026",
+    "result": "",
+    "organizer": "",
+    "location": "",
+    "summary": "",
+    "description": "",
+    "images": [
+      "/uploads/1798722376606-untitled.png"
+    ]
+  },
+  {
     "id": "public-speaking-1",
     "groups": [
       "public-speaking"
@@ -661,7 +679,7 @@
       "/journey/leadership/research/3.jpg"
     ],
     "result": "",
-    "order": 32
+    "order": 33
   },
   {
     "id": "public-speaking-2",
@@ -683,7 +701,7 @@
       "/journey/leadership/student-teacher/last.jpg"
     ],
     "result": "",
-    "order": 33
+    "order": 34
   },
   {
     "id": "public-speaking-3",
@@ -705,7 +723,7 @@
       "/journey/leadership/personality-seminar/7.jpg"
     ],
     "result": "",
-    "order": 34
+    "order": 35
   },
   {
     "id": "public-speaking-4",
@@ -726,25 +744,6 @@
       "/journey/leadership/management-quiz/4.jpg",
       "/journey/leadership/management-quiz/5.jpg",
       "/journey/leadership/management-quiz/mgmtquiz.jpg"
-    ],
-    "result": "",
-    "order": 35
-  },
-  {
-    "id": "public-speaking-5",
-    "groups": [
-      "public-speaking"
-    ],
-    "title": "Student as a Teacher",
-    "category": "Teaching",
-    "date": "Multiple Years",
-    "organizer": "School & College",
-    "location": "Kathmandu",
-    "summary": "Conducted classes as a student teacher.",
-    "description": "I had opportunities to teach fellow students in both school and college through Student as a Teacher programmes. These experiences strengthened my public speaking, classroom management and communication skills.",
-    "images": [
-      "/journey/leadership/student-teacher/1.png",
-      "/journey/leadership/student-teacher/2.jpg"
     ],
     "result": "",
     "order": 36
@@ -910,8 +909,27 @@
     "order": 44
   },
   {
+    "id": "public-speaking-5",
+    "groups": [
+      "public-speaking"
+    ],
+    "title": "Student as a Teacher",
+    "category": "Teaching",
+    "date": "Multiple Years",
+    "organizer": "School & College",
+    "location": "Kathmandu",
+    "summary": "Conducted classes as a student teacher.",
+    "description": "I had opportunities to teach fellow students in both school and college through Student as a Teacher programmes. These experiences strengthened my public speaking, classroom management and communication skills.",
+    "images": [
+      "/journey/leadership/student-teacher/1.png",
+      "/journey/leadership/student-teacher/2.jpg"
+    ],
+    "result": "",
+    "order": 45
+  },
+  {
     "id": "ach-1796143786844",
-    "order": 0,
+    "order": 46,
     "groups": [
       "public-speaking",
       "unepal"
@@ -928,24 +946,6 @@
       "/uploads/1796143934104-6d8edea2-b7bf-4f6a-848e-ccf427c94e27.jpg",
       "/uploads/1796143945644-927917247_122211934844874725_2464281349479471161_n.jpg",
       "/uploads/1796143972423-screenshot-88-.png"
-    ]
-  },
-  {
-    "id": "ach-1798722031526",
-    "order": 0,
-    "groups": [
-      "public-speaking"
-    ],
-    "title": "Book Review Podcast (The Power of Mindset by Dr Rajendra KC)",
-    "category": "Podcast Appearance",
-    "date": "Oct 12, 2026",
-    "result": "",
-    "organizer": "",
-    "location": "",
-    "summary": "",
-    "description": "",
-    "images": [
-      "/uploads/1798722376606-untitled.png"
     ]
   }
 ]
