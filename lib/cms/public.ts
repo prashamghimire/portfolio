@@ -6,7 +6,7 @@ import type { Achievement, Writing } from "./types";
 const cmsAchievements = achievementsJson as Achievement[];
 const cmsWritings = writingsJson as Writing[];
 
-function sortByOrder<T extends { order?: number }>(items: T[]): T[] {
+export function sortByOrder<T extends { order?: number }>(items: T[]): T[] {
   return items
     .map((item, index) => ({ item, index }))
     .sort((a, b) => {
@@ -68,21 +68,27 @@ export interface PublicWriting {
   content: string;
 }
 
-export const writings: PublicWriting[] = sortByOrder(cmsWritings).map((item) => ({
-  id: item.id,
-  order: item.order,
-  title: item.title,
-  slug: item.slug,
-  category: item.category as PublicWriting["category"],
-  language: item.language as PublicWriting["language"],
-  published: item.published,
-  ...(item.updated ? { updated: item.updated } : {}),
-  featured: item.featured,
-  cover: item.cover || null,
-  summary: item.summary,
-  ...(item.background ? { background: item.background } : {}),
-  ...(item.dedication ? { dedication: item.dedication } : {}),
-  topics: item.topics || [],
-  keywords: item.keywords || [],
-  content: item.content || "",
-}));
+export function toPublicWriting(item: Writing): PublicWriting {
+  return {
+    id: item.id,
+    order: item.order,
+    title: item.title,
+    slug: item.slug,
+    category: item.category as PublicWriting["category"],
+    language: item.language as PublicWriting["language"],
+    published: item.published,
+    ...(item.updated ? { updated: item.updated } : {}),
+    featured: item.featured,
+    cover: item.cover || null,
+    summary: item.summary,
+    ...(item.background ? { background: item.background } : {}),
+    ...(item.dedication ? { dedication: item.dedication } : {}),
+    topics: item.topics || [],
+    keywords: item.keywords || [],
+    content: item.content || "",
+  };
+}
+
+export const writings: PublicWriting[] = sortByOrder(cmsWritings).map(
+  toPublicWriting
+);
