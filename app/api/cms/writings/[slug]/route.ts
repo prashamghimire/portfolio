@@ -3,6 +3,7 @@ import { NextResponse } from "next/server";
 import { requireCmsAuth } from "@/lib/cms/api";
 import { readJsonFile, writeJsonFile } from "@/lib/cms/storage";
 import { WRITINGS_PATH, type Writing } from "@/lib/cms/types";
+import { sanitizeWritingHtml } from "@/lib/writing-html";
 
 export const runtime = "nodejs";
 
@@ -64,6 +65,10 @@ export async function PATCH(
   const index = writings.findIndex((item) => item.slug === slug);
   if (index === -1) {
     return NextResponse.json({ error: "Writing not found." }, { status: 404 });
+  }
+
+  if (updates.content !== undefined) {
+    updates.content = sanitizeWritingHtml(updates.content);
   }
 
   writings[index] = { ...writings[index], ...updates };

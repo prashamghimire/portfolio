@@ -3,6 +3,7 @@ import { NextResponse } from "next/server";
 import { requireCmsAuth } from "@/lib/cms/api";
 import { readJsonFile, writeJsonFile } from "@/lib/cms/storage";
 import { WRITINGS_PATH, type Writing } from "@/lib/cms/types";
+import { sanitizeWritingHtml } from "@/lib/writing-html";
 
 export const runtime = "nodejs";
 
@@ -32,9 +33,16 @@ export async function PUT(request: Request) {
     );
   }
 
+  const writings = (body as Writing[]).map((item) => ({
+    ...item,
+    content: typeof item.content === "string"
+      ? sanitizeWritingHtml(item.content)
+      : item.content,
+  }));
+
   await writeJsonFile(
     WRITINGS_PATH,
-    body as Writing[],
+    writings,
     "CMS: update writings"
   );
 

@@ -2,6 +2,8 @@
 
 import { useCallback, useState } from "react";
 
+import RichTextEditor from "@/components/cms/RichTextEditor";
+
 import {
   ACHIEVEMENT_GROUPS,
   WRITING_CATEGORIES,
@@ -1023,12 +1025,14 @@ function WritingModal({
             </label>
           </div>
         </Field>
-        <Field label="Content (Markdown)">
-          <textarea
-            className={`${inputClass} font-mono`}
-            rows={18}
+        <Field
+          label="Content"
+          hint="Use the toolbar to format text, set colours and sizes, or paste/import a .md file."
+        >
+          <RichTextEditor
             value={value.content}
-            onChange={(e) => update("content", e.target.value)}
+            onChange={(html) => update("content", html)}
+            placeholder="Start writing, or paste/import a .md file…"
           />
         </Field>
       </div>

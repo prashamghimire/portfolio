@@ -9,7 +9,7 @@ A Next.js portfolio with a password-protected, GitHub-backed CMS. Prasham can ad
 - The commit triggers a Vercel rebuild, and the live site picks up the changes automatically.
 - Image uploads go to `public/uploads/` in the same way.
 
-The original hardcoded TypeScript data and Markdown files were migrated into those two JSON files. `content/writings/*.md` is no longer used by the site; writing bodies live in the `content` field of each record in `writings.json`.
+The original hardcoded TypeScript data and Markdown files were migrated into those two JSON files. `content/writings/*.md` is no longer used by the site; writing bodies live as formatted HTML in the `content` field of each record in `writings.json`. Existing Markdown was converted to HTML, and you can still paste or import `.md` files from the editor toolbar.
 
 ## Local development
 
@@ -57,7 +57,7 @@ Create a fine-grained PAT at https://github.com/settings/personal-access-tokens 
 1. Visit `https://<your-domain>/admin`.
 2. Enter the shared password.
 3. **Achievements** tab: see cards grouped by page, add new ones, edit or delete existing ones, upload images, then click **Save changes**. Drag a card by the handle on the left (or use the ↑/↓ buttons) to decide which appears at the top. The order applies everywhere that card is shown.
-4. **Writings** tab: add, edit or delete writings. Drag to set the order used in Editor's Picks, the writing list, and the archive. The body is Markdown. Set `Featured` to show a writing in Editor's Picks. Click **Save changes**.
+4. **Writings** tab: add, edit or delete writings. Drag to set the order used in Editor's Picks, the writing list, and the archive. The body uses a Word-style visual editor. Set `Featured` to show a writing in Editor's Picks. Click **Save changes**.
 5. Wait for the Vercel deployment to finish before checking the public site.
 
 ### Editing a writing directly on its page
@@ -65,8 +65,10 @@ Create a fine-grained PAT at https://github.com/settings/personal-access-tokens 
 When you are signed in, every writing page shows an **✎ Edit** button at the top. It is invisible to visitors.
 
 - Click **Edit** (or open `/writings/<slug>?edit=1`) to enter edit mode.
-- Edit the title, subtitle/summary, background, dedication, and Markdown body directly on the page.
-- Use **Write (Markdown)** / **Preview** to check formatting before saving.
+- Edit the title, subtitle/summary, background, dedication, and body directly on the page using the visual editor.
+- Use the toolbar for headings, font size, font family, bold/italic/underline, text colour, highlight, lists, quotes, links, alignment, and undo/redo.
+- Use **📄 .md** in the toolbar to paste Markdown text or choose a `.md` file, then insert it at the cursor or replace the body.
+- Use **Visual editor / Preview** to check the final look before saving.
 - **Save changes** commits the edit to GitHub. Your own view updates immediately; visitors see the change after Vercel rebuilds.
 - Use **Full editor ↗** to change the slug, cover, topics, order, or Featured setting in `/admin`.
 

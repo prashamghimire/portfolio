@@ -1,9 +1,10 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useState } from "react";
 import Link from "next/link";
 
-import { renderMarkdown } from "@/lib/markdown-render";
+import RichTextEditor from "@/components/cms/RichTextEditor";
+import { htmlReadingTime } from "@/lib/markdown-import";
 
 interface EditableFields {
   title: string;
@@ -78,34 +79,12 @@ export default function WritingContent({
     html: string;
     readingTime: number;
   }>({ ...initialFields, html: initialHtml, readingTime: initialReadingTime });
-  const [renderedDraft, setRenderedDraft] = useState({
-    content: initialFields.content,
-    html: initialHtml,
-    readingTime: initialReadingTime,
-  });
-  const [viewMode, setViewMode] = useState<"write" | "preview">("write");
+  const [viewMode, setViewMode] = useState<"edit" | "preview">("edit");
   const [saving, setSaving] = useState(false);
   const [notice, setNotice] = useState<{
     type: "success" | "error";
     text: string;
   } | null>(null);
-
-  useEffect(() => {
-    if (draft.content === renderedDraft.content) return;
-    let active = true;
-    renderMarkdown(draft.content).then((result) => {
-      if (active) {
-        setRenderedDraft({
-          content: draft.content,
-          html: result.htmlContent,
-          readingTime: result.readingTime,
-        });
-      }
-    });
-    return () => {
-      active = false;
-    };
-  }, [draft.content, renderedDraft.content]);
 
   function update<K extends keyof EditableFields>(
     key: K,
@@ -122,7 +101,7 @@ export default function WritingContent({
       background: saved.background,
       dedication: saved.dedication,
     });
-    setViewMode("write");
+    setViewMode("edit");
     setNotice(null);
     setEditing(false);
   }
@@ -143,16 +122,10 @@ export default function WritingContent({
       if (!response.ok) {
         throw new Error(data.error || "Save failed.");
       }
-      const rendered = await renderMarkdown(draft.content);
       setSaved({
         ...draft,
-        html: rendered.htmlContent,
-        readingTime: rendered.readingTime,
-      });
-      setRenderedDraft({
-        content: draft.content,
-        html: rendered.htmlContent,
-        readingTime: rendered.readingTime,
+        html: draft.content,
+        readingTime: htmlReadingTime(draft.content),
       });
       setEditing(false);
       setNotice({
@@ -285,7 +258,7 @@ export default function WritingContent({
 
         <div className="flex flex-wrap gap-6 mt-8 text-slate-600">
           <span>📅 {formatDate(writing.published)}</span>
-          <span>⏱ {(editing ? renderedDraft.readingTime : saved.readingTime)} min read</span>
+          <span>⏱ {(editing ? htmlReadingTime(draft.content) : saved.readingTime)} min read</span>
           <span>🌐 {writing.language}</span>
         </div>
       </section>
@@ -380,14 +353,14 @@ export default function WritingContent({
               <div className="mb-4 flex items-center gap-2">
                 <button
                   type="button"
-                  onClick={() => setViewMode("write")}
+                  onClick={() => setViewMode("edit")}
                   className={`rounded-lg px-3 py-1.5 text-sm font-medium ${
-                    viewMode === "write"
+                    viewMode === "edit"
                       ? "bg-slate-900 text-white"
                       : "bg-slate-100 text-slate-700"
                   }`}
                 >
-                  Write (Markdown)
+                  Visual editor
                 </button>
                 <button
                   type="button"
@@ -401,21 +374,19 @@ export default function WritingContent({
                   Preview
                 </button>
                 <span className="ml-auto text-xs text-slate-500">
-                  Markdown supported
+                  Paste or import .md files from the toolbar
                 </span>
               </div>
-              {viewMode === "write" ? (
-                <textarea
+              {viewMode === "edit" ? (
+                <RichTextEditor
                   value={draft.content}
-                  onChange={(e) => update("content", e.target.value)}
-                  rows={22}
-                  placeholder="Write your writing here in Markdown…"
-                  className={`${inputClass} font-mono text-sm leading-7`}
+                  onChange={(html) => update("content", html)}
+                  placeholder="Start writing, or paste/import a .md file…"
                 />
               ) : (
                 <div
                   className={bodyClasses}
-                  dangerouslySetInnerHTML={{ __html: renderedDraft.html }}
+                  dangerouslySetInnerHTML={{ __html: draft.content }}
                 />
               )}
             </div>
