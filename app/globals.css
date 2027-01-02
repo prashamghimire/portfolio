@@ -35,3 +35,42 @@ body {
   color: #94a3b8;
   pointer-events: none;
 }
+
+.cms-callout {
+  margin: 1.25rem 0;
+  padding: 1rem 1.25rem;
+  background: #fffbeb;
+  border-left: 4px solid #eab308;
+  border-radius: 0.75rem;
+  color: #1e293b;
+}
+
+.ProseMirror table,
+.prose table {
+  border-collapse: collapse;
+  width: 100%;
+  margin: 1.25rem 0;
+  table-layout: fixed;
+}
+
+.ProseMirror th,
+.ProseMirror td,
+.prose th,
+.prose td {
+  border: 1px solid #cbd5e1;
+  padding: 0.5rem 0.75rem;
+  vertical-align: top;
+  text-align: left;
+}
+
+.ProseMirror th,
+.prose th {
+  background: #f8fafc;
+  font-weight: 700;
+}
+
+.ProseMirror img,
+.prose img {
+  max-width: 100%;
+  height: auto;
+}

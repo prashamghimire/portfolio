@@ -66,7 +66,10 @@ When you are signed in, every writing page shows an **✎ Edit** button at the t
 
 - Click **Edit** (or open `/writings/<slug>?edit=1`) to enter edit mode.
 - Edit the title, subtitle/summary, background, dedication, and body directly on the page using the visual editor.
-- Use the toolbar for headings, font size, font family, bold/italic/underline, text colour, highlight, lists, quotes, links, alignment, and undo/redo.
+- The toolbar stays pinned at the top while you edit, so you never have to scroll back up to format selected text.
+- Use the toolbar for headings, many English fonts (including Times New Roman, Georgia, Lora, Merriweather, Playfair Display) and **Noto Serif Devanagari** (with italics), font size, bold/italic/underline, text colour, highlight, left/center/right/**justify**, increase/decrease indent, lists, block quotes, callout boxes, dividers, links, tables, shapes, and undo/redo.
+- Paste images straight from your clipboard with **Ctrl+V / Cmd+V**, drag-and-drop them, or use **🖼 Image**. They upload automatically to `public/uploads/` — no manual downloading needed.
+- Use **📋 Paste img** to insert an image from the clipboard with one click.
 - Use **📄 .md** in the toolbar to paste Markdown text or choose a `.md` file, then insert it at the cursor or replace the body.
 - Use **Visual editor / Preview** to check the final look before saving.
 - **Save changes** commits the edit to GitHub. Your own view updates immediately; visitors see the change after Vercel rebuilds.

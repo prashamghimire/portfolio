@@ -1033,6 +1033,7 @@ function WritingModal({
             value={value.content}
             onChange={(html) => update("content", html)}
             placeholder="Start writing, or paste/import a .md file…"
+            stickyTopClass="top-0"
           />
         </Field>
       </div>

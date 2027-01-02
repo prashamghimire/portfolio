@@ -374,7 +374,7 @@ export default function WritingContent({
                   Preview
                 </button>
                 <span className="ml-auto text-xs text-slate-500">
-                  Paste or import .md files from the toolbar
+                  Toolbar stays visible while you edit · paste images with Ctrl+V
                 </span>
               </div>
               {viewMode === "edit" ? (
